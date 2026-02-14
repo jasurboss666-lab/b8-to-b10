@@ -1,0 +1,10 @@
+# from octal number to base 10. 
+octal_num = input("Enter a octal number (Base 8): ")
+
+b10_val = 0
+
+for digit in octal_num:
+    b10_val = (b10_val * 8) + int(digit)
+
+print(f"Octal:  {octal_num}")
+print(f"Decimal: {b10_val}")
